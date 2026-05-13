@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light theme defaults */
+body {
+  background-color: #f8fafc;
+  color: #1e293b;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Smooth transitions for all interactive elements */
+button, a, .card {
+  transition: all 0.2s ease;
+}
+
+/* Optional: keep neon utility classes for specific highlights */
+.neon-text {
+  color: #0ea5e9;
+  text-shadow: 0 0 2px #0ea5e9;
+}
+.neon-border {
+  border-color: #0ea5e9;
+  box-shadow: 0 0 4px #0ea5e9;
+}
